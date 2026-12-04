@@ -1,6 +1,6 @@
 # Night Street
 
-A native macOS JDM night-town racing and drifting screensaver written in C++20/Objective-C++ with Metal rendering and Jolt Physics.
+A native macOS JDM night-town racing and drifting game written in C++20/Objective-C++ with Metal rendering and Jolt Physics.
 
 ## Features
 
