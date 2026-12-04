@@ -1,0 +1,157 @@
+# The sample bank's recipe: which stretches of which recordings (assets/audio_src, see CREDITS.md) become which loops.
+#   build/soundbank build tools/soundbank.txt assets/audio_src assets/audio
+# engine <id> name=.. ppr=<firing pulses per turn> idle= redline= turbo=<0..1 blow-off loudness> flutter=<0..1>
+#   src <file>                    the recording the following lines cut from
+#   on|off <t0> <t1> [rpm=a,b,..] a loop for the on-throttle / off-throttle layer. Without rpm: the stretch as it is
+#                                 (flattened to its own median speed). With rpm: the part of the stretch (a pull, or a
+#                                 run-down) that passes through each speed, flattened to exactly that speed.
+# loop <id> <file> <t0> <t1>      something without revs: tyres, road, a traffic engine
+# shot <id> <file> <t0> <t1>      a one-off: blow-off, pop, gear, impact, horn
+# Times were chosen from "soundbank scan" / "soundbank env" listings, not by ear.
+
+# ---- 0: twin-rotor rotary. Recording: a Mazda RX-8 (Renesis, not the RX-7's 13B turbo: no acceptable RX-7 recording was found)
+engine rotary name=Mazda_rotary_(RX-8_recording) ppr=2 cyc=1 idle=850 redline=9000 turbo=0.6 flutter=0.2
+src wikimedia/rx8_cz125.mp3
+on  22.70 24.40
+off 22.70 24.40
+on  5.40 6.45 rpm=1900 band=0.14
+on  6.90 8.50 rpm=3000,3600,4300 band=0.12
+on  20.50 22.10
+on  11.35 11.95
+off 0.46 1.35 rpm=1800,1300 band=0.14
+off 8.45 9.10 rpm=3800,3000 band=0.14
+off 13.05 13.95 rpm=5800,5100 band=0.10
+
+# ---- 1: 2.6 straight six, twin turbo (Skyline GT-R). Recordings: an R32 GT-R (idle, run-down) and two R34s
+engine rb26 name=Nissan_RB26_straight_six ppr=3 idle=950 redline=8000 turbo=0.8 flutter=0.5
+src wikimedia/gtr_hks_galaxygold.mp3
+on  9.40 12.95
+off 9.40 12.95
+off 18.72 21.41 rpm=3200,2600,2100,1600,1250 band=0.11
+src wikimedia/gtr_r34_torrisi.mp3
+on  141.18 142.43
+on  49.40 51.70 rpm=2500,3000,3500,3950 band=0.10
+on  53.50 54.08
+on  58.03 58.77
+src wikimedia/r34_apelsinka.mp3
+on  245.90 247.40
+on  240.20 241.80
+off 123.25 125.53 rpm=3800 band=0.10
+
+# ---- 2: 3.0 straight six, single turbo (Supra). Recordings: a Supra on a chassis dyno (the pull), a Lexus IS300 (2JZ-GE: idle and low revs)
+engine jz name=Toyota_2JZ_straight_six ppr=3 idle=750 redline=7200 turbo=1.0 flutter=1.0
+src wikimedia/is300.mp3
+on  61.97 63.32
+off 61.97 63.32
+on  2.25 4.85 rpm=1300,1700,2100 band=0.12
+off 43.35 44.68 rpm=2000,1500 band=0.13
+off 4.88 5.83 rpm=2300 band=0.10
+src freesound/supra_dyno.mp3
+on  2.58 4.02 rpm=2600,3100 band=0.10
+on  11.22 14.70
+on  18.18 21.00 rpm=3750,4200 band=0.06
+on  21.83 24.26 rpm=5300,6000,6700,7300 band=0.07
+off 26.22 27.28 rpm=5500,4500 band=0.10
+
+# ---- 3: 2.0 turbo four (Lancer Evo). Recordings: a Mitsubishi Eclipse GSX (the same 4G63T engine; under way), a Nissan 200SX SR20DET (overrun)
+engine g63 name=Mitsubishi_4G63_turbo_four ppr=2 idle=850 redline=7600 turbo=1.0 flutter=0.15
+src wikimedia/eclipse.mp3
+on  0.42 1.95
+off 0.42 1.95
+on  40.24 43.56 rpm=1400
+on  29.21 33.00
+on  10.54 11.84
+on  22.55 23.43
+on  34.85 36.00 rpm=4000,4400 band=0.08
+on  9.61 10.40
+src wikimedia/200sx_s13.mp3
+on  78.16 78.60 rpm=5100 band=0.10
+on  76.58 77.37 rpm=5450,4700 band=0.09
+off 78.16 80.60 rpm=5000,4200,3500,2900,2300,1800,1400 band=0.10
+
+# ---- 4, 5: for cars to come. A small twin-cam four (Mazda MX-5 1.6, on the road) and a turbo flat four (Subaru WRX STI)
+engine na4 name=small_twin-cam_four_(MX-5_recording) ppr=2 idle=850 redline=7200 turbo=0 flutter=0
+src wikimedia/mx5_rideinjapan.mp3
+on  8.40 16.80
+off 8.40 16.80
+on  520.24 520.68
+on  447.80 459.20
+on  281.70 291.70
+on  181.60 187.90
+on  218.85 222.73
+on  393.74 395.55
+on  198.32 199.53
+on  482.00 482.98
+on  496.86 497.74
+on  497.77 498.67
+on  122.49 122.93
+off 54.71 58.31 rpm=5500,4500,3600,2900,2300,1800,1400 band=0.10
+engine boxer name=turbo_flat_four_(WRX_STI_recording) ppr=2 idle=850 redline=7000 turbo=0.9 flutter=0.3
+src wikimedia/sti_tomei.mp3
+on  138.81 139.53
+off 138.81 139.53
+on  109.90 110.36
+on  88.75 90.00
+on  127.78 128.85
+on  9.59 10.17
+on  2.53 2.93
+on  209.35 209.91
+off 95.69 97.73 rpm=1500,1100 band=0.12
+
+# ---- tyres ----
+loop squeal_a freesound/squeal4.mp3 4.0 8.5 blend=0.4 level=-18
+loop squeal_b freesound/squeal3.mp3 6.10 7.15 blend=0.15 level=-18
+loop spin     freesound/burnout.mp3 3.2 5.6 blend=0.3 level=-18
+loop skid_wet freesound/wet_stop.mp3 11.12 12.18 blend=0.15 level=-20
+
+# ---- turbo, exhaust, gearbox ----
+shot bov   freesound/turbo_bov.mp3 2.06 2.60 peak=0.7 fade=0.42
+shot pop1  freesound/backfire_reverb.mp3 0.00 0.42 peak=0.8
+shot pop2  freesound/backfire_reverb.mp3 1.80 2.24 peak=0.8
+shot pop3  freesound/backfire_reverb.mp3 3.98 4.36 peak=0.8
+shot pop4  freesound/backfire_reverb.mp3 5.02 5.50 peak=0.8
+shot pop5  freesound/backfire_reverb.mp3 5.80 6.34 peak=0.8
+shot pop6  freesound/backfire_mono.mp3 0.18 0.42 peak=0.8
+shot shift1 freesound/shift_elise_in1.mp3 4.46 4.80 peak=0.6
+shot shift2 freesound/shift_elise_in1.mp3 8.22 8.48 peak=0.6
+shot shift3 freesound/shift_elise_in1.mp3 9.92 10.34 peak=0.6
+
+# ---- impacts ----
+shot crash_a freesound/crash1.mp3 0.02 1.40 peak=0.9
+shot crash_b freesound/crash2.mp3 0.00 0.80 peak=0.9
+shot crash_c freesound/crash_glass.mp3 0.00 2.00 peak=0.9
+shot clank   freesound/clank.mp3 0.00 0.40 peak=0.9
+shot glass   freesound/glass.mp3 0.28 1.40 peak=0.8
+shot horn_a  freesound/horn1.mp3 0.00 0.54 peak=0.7
+shot horn_b  freesound/horn3.mp3 0.94 1.75 peak=0.7
+shot horn_c  freesound/horn1.mp3 0.66 0.88 peak=0.7
+
+# ---- road, wind, loose surface ----
+loop road   freesound/interior_drive.mp3 1.0 6.6 blend=0.6 level=-22
+loop wind   freesound/wind.mp3 4.0 11.0 blend=0.8 level=-22
+loop gravel freesound/gravel2.mp3 2.0 7.0 blend=0.5 level=-20
+
+# ---- other vehicles (ids beginning t_ are not offered to the player's cars) ----
+engine t_car name=traffic_saloon ppr=2 idle=740 redline=6000
+src freesound/lancer_idle.mp3
+on  0.20 6.40 max=3.0
+src wikimedia/eclipse.mp3
+on  29.21 33.00
+on  22.55 23.43
+engine t_kei name=traffic_kei_(Suzuki_Jimny_recording) ppr=2 idle=850 redline=6500
+src wikimedia/jimny.mp3
+on  20.55 22.75
+on  16.18 19.74 rpm=3000,2200,1500 band=0.12
+on  54.24 55.82
+engine t_bus name=traffic_bus_diesel ppr=3 idle=940 redline=2600
+src freesound/bus_idle.mp3
+on  3.70 11.40 max=3.0
+engine t_scooter name=traffic_scooter_(Vespa_two-stroke) ppr=1 cyc=1 idle=1300 redline=6500
+src freesound/vespa1.mp3
+on  3.44 5.43 rpm=1500,2200,3000 band=0.12
+on  6.97 7.38
+on  7.41 8.15 rpm=4800 band=0.10
+engine t_moto name=traffic_motorcycle ppr=2 idle=1300 redline=9000
+src freesound/motorbike_by.mp3
+on  5.46 6.25
+on  6.76 7.36

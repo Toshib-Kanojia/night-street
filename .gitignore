@@ -1,0 +1,37 @@
+# Build output
+build/
+*.o
+*.a
+*.so
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Temporary
+*.tmp
+*.log
+*.out
+
+# Source assets (keep compiled, drop sources)
+assets/*_src/
+textures/*_src/
+*.blend
+*.max
+*.maya
+*.rig
+
+# Large intermediate files
+*.psd
+*.ai

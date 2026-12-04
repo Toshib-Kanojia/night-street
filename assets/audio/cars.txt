@@ -1,0 +1,165 @@
+# written by tools/soundbank.cpp from tools/soundbank.txt: what is in cars.nsb
+
+engine 0 rotary "Mazda rotary (RX-8 recording)": 2.0 firing pulses a turn, idle 850, redline 9000 rev/min
+  (on 4300 from wikimedia/rx8_cz125.mp3 7.67-7.74 skipped: too short)
+  (off 1300 from wikimedia/rx8_cz125.mp3 0.97-1.23 skipped: the stretch measures 1420 rev/min, not the 1300 it was taken for)
+  (off 3000: not in wikimedia/rx8_cz125.mp3 8.45-9.10)
+  (off 5100: not in wikimedia/rx8_cz125.mp3 13.05-13.95)
+  on    858 rev/min (firing 28.6 Hz)  1.33 s, 19 cycles  from wikimedia/rx8_cz125.mp3 22.70-24.40 s (drift 6 % flattened)  centroid 721 Hz (721 as recorded, tilt +0 dB)  seam: match 0.32, step 0.09 x the loop's own 99.9th-percentile step, flux 1.28 x median
+  on   1851 rev/min (firing 61.7 Hz)  0.94 s, 29 cycles  from wikimedia/rx8_cz125.mp3 5.40-6.45 s (drift 41 % flattened)  centroid 899 Hz (373 as recorded, tilt +8 dB)  seam: match 0.39, step 0.02 x the loop's own 99.9th-percentile step, flux 1.23 x median
+  on   2937 rev/min (firing 97.9 Hz)  0.27 s, 13 cycles  from wikimedia/rx8_cz125.mp3 6.90-7.29 s (drift 21 % flattened)  centroid 886 Hz (1389 as recorded, tilt -4 dB)  seam: match 0.32, step 0.34 x the loop's own 99.9th-percentile step, flux 1.40 x median
+  on   3502 rev/min (firing 116.7 Hz)  0.81 s, 47 cycles  from wikimedia/rx8_cz125.mp3 7.27-8.18 s (drift 26 % flattened)  centroid 955 Hz (1484 as recorded, tilt -5 dB)  seam: match 0.17, step 0.54 x the loop's own 99.9th-percentile step, flux 1.17 x median
+  on   4990 rev/min (firing 166.3 Hz)  1.53 s, 127 cycles  from wikimedia/rx8_cz125.mp3 20.50-22.10 s (drift 1 % flattened)  centroid 1136 Hz (481 as recorded, tilt +8 dB)  seam: match 0.79, step 0.04 x the loop's own 99.9th-percentile step, flux 0.97 x median
+  on   6710 rev/min (firing 223.7 Hz)  0.54 s, 60 cycles  from wikimedia/rx8_cz125.mp3 11.35-11.95 s (drift 5 % flattened)  centroid 1297 Hz (992 as recorded, tilt +3 dB)  seam: match 0.30, step 0.36 x the loop's own 99.9th-percentile step, flux 1.31 x median
+  off   858 rev/min (firing 28.6 Hz)  1.33 s, 19 cycles  from wikimedia/rx8_cz125.mp3 22.70-24.40 s (drift 6 % flattened)  centroid 721 Hz (721 as recorded, tilt +0 dB)  seam: match 0.32, step 0.09 x the loop's own 99.9th-percentile step, flux 1.28 x median
+  off  1907 rev/min (firing 63.6 Hz)  0.16 s, 5 cycles  from wikimedia/rx8_cz125.mp3 0.58-0.90 s (drift 30 % flattened)  centroid 0 Hz (0 as recorded, tilt +0 dB)  seam: match 0.54, step 0.28 x the loop's own 99.9th-percentile step, flux 1.21 x median
+  off  3894 rev/min (firing 129.8 Hz)  0.23 s, 15 cycles  from wikimedia/rx8_cz125.mp3 8.50-8.80 s (drift 19 % flattened)  centroid 1126 Hz (3000 as recorded, tilt -17 dB)  seam: match 0.22, step 0.52 x the loop's own 99.9th-percentile step, flux 1.21 x median
+  off  6005 rev/min (firing 200.2 Hz)  0.44 s, 44 cycles  from wikimedia/rx8_cz125.mp3 13.10-13.58 s (drift 18 % flattened)  centroid 1265 Hz (1265 as recorded, tilt +0 dB)  seam: match -0.04, step 0.47 x the loop's own 99.9th-percentile step, flux 1.34 x median
+
+engine 1 rb26 "Nissan RB26 straight six": 3.0 firing pulses a turn, idle 950, redline 8000 rev/min
+  (off 1600 from wikimedia/gtr_hks_galaxygold.mp3 20.11-20.48 skipped: under four engine cycles of material)
+  (off 1250 from wikimedia/gtr_hks_galaxygold.mp3 20.51-20.81 skipped: under four engine cycles of material)
+  (on 3950: not in wikimedia/gtr_r34_torrisi.mp3 49.40-51.70)
+  on    975 rev/min (firing 48.8 Hz)  2.46 s, 20 cycles  from wikimedia/gtr_hks_galaxygold.mp3 9.40-12.95 s (drift 3 % flattened)  centroid 118 Hz (106 as recorded, tilt +8 dB)  seam: match 0.98, step 0.20 x the loop's own 99.9th-percentile step, flux 1.19 x median
+  on   1847 rev/min (firing 92.3 Hz)  0.91 s, 14 cycles  from wikimedia/gtr_r34_torrisi.mp3 141.18-142.43 s (drift 2 % flattened)  centroid 251 Hz (251 as recorded, tilt +0 dB)  seam: match 0.45, step 0.35 x the loop's own 99.9th-percentile step, flux 1.74 x median
+  on   2473 rev/min (firing 123.6 Hz)  0.58 s, 12 cycles  from wikimedia/gtr_r34_torrisi.mp3 49.40-50.28 s (drift 18 % flattened)  centroid 366 Hz (524 as recorded, tilt -6 dB)  seam: match 0.37, step 0.03 x the loop's own 99.9th-percentile step, flux 1.07 x median
+  on   2854 rev/min (firing 142.7 Hz)  0.21 s, 5 cycles  from wikimedia/gtr_r34_torrisi.mp3 50.26-50.56 s (drift 20 % flattened)  centroid 419 Hz (449 as recorded, tilt -2 dB)  seam: match 0.26, step 0.28 x the loop's own 99.9th-percentile step, flux 1.31 x median
+  on   3461 rev/min (firing 173.1 Hz)  0.55 s, 16 cycles  from wikimedia/gtr_r34_torrisi.mp3 50.54-51.26 s (drift 18 % flattened)  centroid 444 Hz (444 as recorded, tilt +0 dB)  seam: match 0.32, step 0.27 x the loop's own 99.9th-percentile step, flux 1.90 x median
+  on   5531 rev/min (firing 276.5 Hz)  0.48 s, 22 cycles  from wikimedia/gtr_r34_torrisi.mp3 53.50-54.08 s (drift 2 % flattened)  centroid 698 Hz (698 as recorded, tilt +0 dB)  seam: match 0.12, step 0.10 x the loop's own 99.9th-percentile step, flux 1.76 x median
+  on   6208 rev/min (firing 310.4 Hz)  0.64 s, 33 cycles  from wikimedia/gtr_r34_torrisi.mp3 58.03-58.77 s (drift 2 % flattened)  centroid 759 Hz (642 as recorded, tilt +2 dB)  seam: match 0.41, step 0.06 x the loop's own 99.9th-percentile step, flux 1.65 x median
+  on   6669 rev/min (firing 333.5 Hz)  1.40 s, 78 cycles  from wikimedia/r34_apelsinka.mp3 245.90-247.40 s (drift 7 % flattened)  centroid 825 Hz (825 as recorded, tilt +0 dB)  seam: match 0.34, step 0.87 x the loop's own 99.9th-percentile step, flux 1.06 x median
+  on   6939 rev/min (firing 347.0 Hz)  1.50 s, 87 cycles  from wikimedia/r34_apelsinka.mp3 240.20-241.80 s (drift 10 % flattened)  centroid 924 Hz (1373 as recorded, tilt -9 dB)  seam: match 0.30, step 0.67 x the loop's own 99.9th-percentile step, flux 1.27 x median
+  off   975 rev/min (firing 48.8 Hz)  2.46 s, 20 cycles  from wikimedia/gtr_hks_galaxygold.mp3 9.40-12.95 s (drift 3 % flattened)  centroid 97 Hz (106 as recorded, tilt -8 dB)  seam: match 0.98, step 0.46 x the loop's own 99.9th-percentile step, flux 1.50 x median
+  off  3341 rev/min (firing 167.0 Hz)  0.25 s, 7 cycles  from wikimedia/gtr_hks_galaxygold.mp3 18.74-19.18 s (drift 22 % flattened)  centroid 253 Hz (253 as recorded, tilt +0 dB)  seam: match 0.92, step 0.62 x the loop's own 99.9th-percentile step, flux 1.34 x median
+  off  2701 rev/min (firing 135.1 Hz)  0.31 s, 7 cycles  from wikimedia/gtr_hks_galaxygold.mp3 19.16-19.60 s (drift 23 % flattened)  centroid 172 Hz (154 as recorded, tilt +8 dB)  seam: match 0.90, step 0.07 x the loop's own 99.9th-percentile step, flux 1.46 x median
+  off  2192 rev/min (firing 109.6 Hz)  0.27 s, 5 cycles  from wikimedia/gtr_hks_galaxygold.mp3 19.60-20.02 s (drift 23 % flattened)  centroid 140 Hz (124 as recorded, tilt +8 dB)  seam: match 0.96, step 0.59 x the loop's own 99.9th-percentile step, flux 1.20 x median
+  off  3978 rev/min (firing 198.9 Hz)  2.11 s, 70 cycles  from wikimedia/r34_apelsinka.mp3 123.25-125.53 s (drift 31 % flattened)  centroid 310 Hz (426 as recorded, tilt -5 dB)  seam: match 0.18, step 0.16 x the loop's own 99.9th-percentile step, flux 1.65 x median
+
+engine 2 jz "Toyota 2JZ straight six": 3.0 firing pulses a turn, idle 750, redline 7200 rev/min
+  (off 1500: not in wikimedia/is300.mp3 43.35-44.68)
+  (on 7300: not in freesound/supra_dyno.mp3 21.83-24.26)
+  (off 4500: not in freesound/supra_dyno.mp3 26.22-27.28)
+  on    728 rev/min (firing 36.4 Hz)  0.66 s, 4 cycles  from wikimedia/is300.mp3 61.97-63.32 s (drift 4 % flattened)  centroid 147 Hz (149 as recorded, tilt -2 dB)  seam: match 0.79, step 0.56 x the loop's own 99.9th-percentile step, flux 1.13 x median
+  on   1257 rev/min (firing 62.8 Hz)  0.38 s, 4 cycles  from wikimedia/is300.mp3 2.60-3.16 s (drift 26 % flattened)  centroid 156 Hz (144 as recorded, tilt +8 dB)  seam: match 0.88, step 0.08 x the loop's own 99.9th-percentile step, flux 1.39 x median
+  on   1668 rev/min (firing 83.4 Hz)  0.43 s, 6 cycles  from wikimedia/is300.mp3 3.25-3.99 s (drift 26 % flattened)  centroid 178 Hz (170 as recorded, tilt +8 dB)  seam: match 0.95, step 0.12 x the loop's own 99.9th-percentile step, flux 1.37 x median
+  on   2046 rev/min (firing 102.3 Hz)  0.53 s, 9 cycles  from wikimedia/is300.mp3 3.85-4.62 s (drift 25 % flattened)  centroid 208 Hz (202 as recorded, tilt +8 dB)  seam: match 0.96, step 0.28 x the loop's own 99.9th-percentile step, flux 1.30 x median
+  on   2527 rev/min (firing 126.4 Hz)  0.24 s, 5 cycles  from freesound/supra_dyno.mp3 2.79-3.14 s (drift 14 % flattened)  centroid 241 Hz (170 as recorded, tilt +8 dB)  seam: match 0.70, step 0.22 x the loop's own 99.9th-percentile step, flux 2.42 x median
+  on   2960 rev/min (firing 148.0 Hz)  0.20 s, 5 cycles  from freesound/supra_dyno.mp3 3.07-3.46 s (drift 20 % flattened)  centroid 458 Hz (336 as recorded, tilt +4 dB)  seam: match 0.87, step 0.52 x the loop's own 99.9th-percentile step, flux 0.92 x median
+  on   3301 rev/min (firing 165.1 Hz)  2.40 s, 66 cycles  from freesound/supra_dyno.mp3 11.22-14.70 s (drift 8 % flattened)  centroid 499 Hz (405 as recorded, tilt +3 dB)  seam: match 0.42, step 0.11 x the loop's own 99.9th-percentile step, flux 1.40 x median
+  on   3739 rev/min (firing 187.0 Hz)  1.48 s, 46 cycles  from freesound/supra_dyno.mp3 18.20-19.83 s (drift 10 % flattened)  centroid 636 Hz (636 as recorded, tilt +0 dB)  seam: match 0.28, step 0.35 x the loop's own 99.9th-percentile step, flux 1.38 x median
+  on   4158 rev/min (firing 207.9 Hz)  0.98 s, 34 cycles  from freesound/supra_dyno.mp3 19.76-20.92 s (drift 12 % flattened)  centroid 625 Hz (625 as recorded, tilt +0 dB)  seam: match 0.14, step 0.11 x the loop's own 99.9th-percentile step, flux 1.79 x median
+  on   5236 rev/min (firing 261.8 Hz)  0.73 s, 32 cycles  from freesound/supra_dyno.mp3 21.85-22.69 s (drift 14 % flattened)  centroid 758 Hz (1691 as recorded, tilt -9 dB)  seam: match 0.44, step 0.21 x the loop's own 99.9th-percentile step, flux 1.19 x median
+  on   5873 rev/min (firing 293.7 Hz)  0.58 s, 28 cycles  from freesound/supra_dyno.mp3 22.55-23.25 s (drift 15 % flattened)  centroid 897 Hz (5487 as recorded, tilt -21 dB)  seam: match 0.41, step 0.11 x the loop's own 99.9th-percentile step, flux 0.53 x median
+  on   6628 rev/min (firing 331.4 Hz)  0.76 s, 42 cycles  from freesound/supra_dyno.mp3 23.06-23.87 s (drift 14 % flattened)  centroid 876 Hz (5226 as recorded, tilt -20 dB)  seam: match 0.12, step 0.05 x the loop's own 99.9th-percentile step, flux 1.37 x median
+  off   728 rev/min (firing 36.4 Hz)  0.66 s, 4 cycles  from wikimedia/is300.mp3 61.97-63.32 s (drift 4 % flattened)  centroid 149 Hz (149 as recorded, tilt +0 dB)  seam: match 0.79, step 0.55 x the loop's own 99.9th-percentile step, flux 1.12 x median
+  off  2043 rev/min (firing 102.2 Hz)  0.65 s, 11 cycles  from wikimedia/is300.mp3 43.35-44.30 s (drift 27 % flattened)  centroid 168 Hz (152 as recorded, tilt +8 dB)  seam: match 0.71, step 0.10 x the loop's own 99.9th-percentile step, flux 2.00 x median
+  off  2360 rev/min (firing 118.0 Hz)  0.76 s, 15 cycles  from wikimedia/is300.mp3 4.88-5.83 s (drift 36 % flattened)  centroid 193 Hz (172 as recorded, tilt +8 dB)  seam: match 0.18, step 0.03 x the loop's own 99.9th-percentile step, flux 1.48 x median
+  off  5618 rev/min (firing 280.9 Hz)  0.58 s, 27 cycles  from freesound/supra_dyno.mp3 26.22-26.87 s (drift 22 % flattened)  centroid 971 Hz (1380 as recorded, tilt -7 dB)  seam: match 0.19, step 0.43 x the loop's own 99.9th-percentile step, flux 1.29 x median
+
+engine 3 g63 "Mitsubishi 4G63 turbo four": 2.0 firing pulses a turn, idle 850, redline 7600 rev/min
+  (on 4400: not in wikimedia/eclipse.mp3 34.85-36.00)
+  (on 5450 from wikimedia/200sx_s13.mp3 76.60-76.86 skipped: under 0.15 s: too little to be more than a buzz)
+  (off 1800 from wikimedia/200sx_s13.mp3 80.02-80.23 skipped: under four engine cycles of material)
+  (off 1400 from wikimedia/200sx_s13.mp3 80.27-80.53 skipped: under four engine cycles of material)
+  on    768 rev/min (firing 25.6 Hz)  0.79 s, 5 cycles  from wikimedia/eclipse.mp3 0.42-1.95 s (drift 6 % flattened)  centroid 194 Hz (233 as recorded, tilt -2 dB)  seam: match 0.71, step 0.30 x the loop's own 99.9th-percentile step, flux 1.21 x median
+  on   1397 rev/min (firing 46.6 Hz)  2.32 s, 27 cycles  from wikimedia/eclipse.mp3 40.24-43.56 s (drift 18 % flattened)  centroid 243 Hz (298 as recorded, tilt -5 dB)  seam: match 0.36, step 0.05 x the loop's own 99.9th-percentile step, flux 1.11 x median
+  on   2026 rev/min (firing 67.5 Hz)  2.31 s, 39 cycles  from wikimedia/eclipse.mp3 29.21-33.00 s (drift 4 % flattened)  centroid 227 Hz (197 as recorded, tilt +5 dB)  seam: match 0.45, step 0.23 x the loop's own 99.9th-percentile step, flux 1.11 x median
+  on   2653 rev/min (firing 88.4 Hz)  1.04 s, 23 cycles  from wikimedia/eclipse.mp3 10.54-11.84 s (drift 10 % flattened)  centroid 269 Hz (269 as recorded, tilt +0 dB)  seam: match 0.41, step 0.05 x the loop's own 99.9th-percentile step, flux 1.42 x median
+  on   3502 rev/min (firing 116.7 Hz)  0.68 s, 20 cycles  from wikimedia/eclipse.mp3 22.55-23.43 s (drift 22 % flattened)  centroid 159 Hz (139 as recorded, tilt +8 dB)  seam: match 0.79, step 0.09 x the loop's own 99.9th-percentile step, flux 1.08 x median
+  on   3950 rev/min (firing 131.7 Hz)  0.67 s, 22 cycles  from wikimedia/eclipse.mp3 34.85-35.66 s (drift 12 % flattened)  centroid 293 Hz (293 as recorded, tilt +0 dB)  seam: match 0.58, step 0.62 x the loop's own 99.9th-percentile step, flux 1.45 x median
+  on   4074 rev/min (firing 135.8 Hz)  0.62 s, 21 cycles  from wikimedia/eclipse.mp3 9.61-10.40 s (drift 19 % flattened)  centroid 278 Hz (278 as recorded, tilt +0 dB)  seam: match 0.41, step 0.42 x the loop's own 99.9th-percentile step, flux 1.10 x median
+  on   5291 rev/min (firing 176.4 Hz)  0.34 s, 15 cycles  from wikimedia/200sx_s13.mp3 78.16-78.60 s (drift 21 % flattened)  centroid 342 Hz (382 as recorded, tilt -3 dB)  seam: match 0.64, step 0.26 x the loop's own 99.9th-percentile step, flux 1.28 x median
+  on   4892 rev/min (firing 163.1 Hz)  0.32 s, 13 cycles  from wikimedia/200sx_s13.mp3 76.74-77.21 s (drift 18 % flattened)  centroid 300 Hz (300 as recorded, tilt +0 dB)  seam: match 0.64, step 0.31 x the loop's own 99.9th-percentile step, flux 1.65 x median
+  off   768 rev/min (firing 25.6 Hz)  0.79 s, 5 cycles  from wikimedia/eclipse.mp3 0.42-1.95 s (drift 6 % flattened)  centroid 233 Hz (233 as recorded, tilt +0 dB)  seam: match 0.71, step 0.31 x the loop's own 99.9th-percentile step, flux 1.22 x median
+  off  5188 rev/min (firing 172.9 Hz)  0.32 s, 14 cycles  from wikimedia/200sx_s13.mp3 78.16-78.58 s (drift 20 % flattened)  centroid 374 Hz (374 as recorded, tilt +0 dB)  seam: match 0.62, step 0.32 x the loop's own 99.9th-percentile step, flux 1.30 x median
+  off  4371 rev/min (firing 145.7 Hz)  0.30 s, 11 cycles  from wikimedia/200sx_s13.mp3 78.51-78.97 s (drift 22 % flattened)  centroid 332 Hz (256 as recorded, tilt +7 dB)  seam: match 0.82, step 0.45 x the loop's own 99.9th-percentile step, flux 1.09 x median
+  off  3626 rev/min (firing 120.9 Hz)  0.23 s, 7 cycles  from wikimedia/200sx_s13.mp3 78.93-79.30 s (drift 21 % flattened)  centroid 379 Hz (397 as recorded, tilt -2 dB)  seam: match 0.28, step 0.13 x the loop's own 99.9th-percentile step, flux 1.40 x median
+  off  3034 rev/min (firing 101.1 Hz)  0.16 s, 4 cycles  from wikimedia/200sx_s13.mp3 79.25-79.60 s (drift 21 % flattened)  centroid 0 Hz (0 as recorded, tilt +0 dB)  seam: match 0.40, step 0.16 x the loop's own 99.9th-percentile step, flux 1.11 x median
+  off  2440 rev/min (firing 81.3 Hz)  0.20 s, 4 cycles  from wikimedia/200sx_s13.mp3 79.60-79.97 s (drift 21 % flattened)  centroid 293 Hz (293 as recorded, tilt +0 dB)  seam: match 0.54, step 0.00 x the loop's own 99.9th-percentile step, flux 1.36 x median
+
+engine 4 na4 "small twin-cam four (MX-5 recording)": 2.0 firing pulses a turn, idle 850, redline 7200 rev/min
+  (on 0 from wikimedia/mx5_rideinjapan.mp3 520.24-520.68 skipped: under four engine cycles of material)
+  (off 2300 from wikimedia/mx5_rideinjapan.mp3 57.06-57.36 skipped: under four engine cycles of material)
+  (off 1800 from wikimedia/mx5_rideinjapan.mp3 57.45-57.82 skipped: under four engine cycles of material)
+  (off 1400 from wikimedia/mx5_rideinjapan.mp3 57.89-58.29 skipped: under four engine cycles of material)
+  on    834 rev/min (firing 27.8 Hz)  2.30 s, 16 cycles  from wikimedia/mx5_rideinjapan.mp3 8.40-16.80 s (drift 3 % flattened)  centroid 275 Hz (406 as recorded, tilt -6 dB)  seam: match 0.83, step 0.07 x the loop's own 99.9th-percentile step, flux 1.58 x median
+  on   2407 rev/min (firing 80.2 Hz)  2.34 s, 47 cycles  from wikimedia/mx5_rideinjapan.mp3 447.80-459.20 s (drift 3 % flattened)  centroid 506 Hz (506 as recorded, tilt +0 dB)  seam: match 0.78, step 0.11 x the loop's own 99.9th-percentile step, flux 1.09 x median
+  on   2785 rev/min (firing 92.8 Hz)  2.37 s, 55 cycles  from wikimedia/mx5_rideinjapan.mp3 281.70-291.70 s (drift 3 % flattened)  centroid 557 Hz (422 as recorded, tilt +4 dB)  seam: match 0.79, step 0.03 x the loop's own 99.9th-percentile step, flux 1.11 x median
+  on   3277 rev/min (firing 109.2 Hz)  2.49 s, 68 cycles  from wikimedia/mx5_rideinjapan.mp3 181.60-187.90 s (drift 4 % flattened)  centroid 580 Hz (381 as recorded, tilt +8 dB)  seam: match 0.90, step 0.12 x the loop's own 99.9th-percentile step, flux 1.45 x median
+  on   3509 rev/min (firing 117.0 Hz)  2.46 s, 72 cycles  from wikimedia/mx5_rideinjapan.mp3 218.85-222.73 s (drift 4 % flattened)  centroid 599 Hz (498 as recorded, tilt +3 dB)  seam: match 0.55, step 0.44 x the loop's own 99.9th-percentile step, flux 1.49 x median
+  on   4212 rev/min (firing 140.4 Hz)  1.65 s, 58 cycles  from wikimedia/mx5_rideinjapan.mp3 393.74-395.55 s (drift 4 % flattened)  centroid 785 Hz (785 as recorded, tilt +0 dB)  seam: match 0.20, step 0.42 x the loop's own 99.9th-percentile step, flux 1.43 x median
+  on   4692 rev/min (firing 156.4 Hz)  1.13 s, 44 cycles  from wikimedia/mx5_rideinjapan.mp3 198.32-199.53 s (drift 4 % flattened)  centroid 817 Hz (861 as recorded, tilt -2 dB)  seam: match 0.36, step 0.23 x the loop's own 99.9th-percentile step, flux 1.00 x median
+  on   5160 rev/min (firing 172.0 Hz)  0.91 s, 39 cycles  from wikimedia/mx5_rideinjapan.mp3 482.00-482.98 s (drift 4 % flattened)  centroid 898 Hz (982 as recorded, tilt -3 dB)  seam: match 0.82, step 0.13 x the loop's own 99.9th-percentile step, flux 0.96 x median
+  on   5772 rev/min (firing 192.4 Hz)  0.79 s, 38 cycles  from wikimedia/mx5_rideinjapan.mp3 496.86-497.74 s (drift 4 % flattened)  centroid 769 Hz (769 as recorded, tilt +0 dB)  seam: match 0.86, step 0.02 x the loop's own 99.9th-percentile step, flux 1.28 x median
+  on   5998 rev/min (firing 199.9 Hz)  0.82 s, 41 cycles  from wikimedia/mx5_rideinjapan.mp3 497.77-498.67 s (drift 4 % flattened)  centroid 884 Hz (884 as recorded, tilt +0 dB)  seam: match 0.86, step 0.08 x the loop's own 99.9th-percentile step, flux 1.05 x median
+  on   6528 rev/min (firing 217.6 Hz)  0.33 s, 18 cycles  from wikimedia/mx5_rideinjapan.mp3 122.49-122.93 s (drift 4 % flattened)  centroid 875 Hz (783 as recorded, tilt +2 dB)  seam: match 0.41, step 0.24 x the loop's own 99.9th-percentile step, flux 1.19 x median
+  off   834 rev/min (firing 27.8 Hz)  2.30 s, 16 cycles  from wikimedia/mx5_rideinjapan.mp3 8.40-16.80 s (drift 3 % flattened)  centroid 488 Hz (406 as recorded, tilt +2 dB)  seam: match 0.83, step 0.13 x the loop's own 99.9th-percentile step, flux 1.48 x median
+  off  5668 rev/min (firing 188.9 Hz)  0.42 s, 20 cycles  from wikimedia/mx5_rideinjapan.mp3 54.99-55.52 s (drift 21 % flattened)  centroid 1112 Hz (922 as recorded, tilt +2 dB)  seam: match 0.56, step 0.73 x the loop's own 99.9th-percentile step, flux 0.97 x median
+  off  4666 rev/min (firing 155.5 Hz)  0.33 s, 13 cycles  from wikimedia/mx5_rideinjapan.mp3 55.52-56.01 s (drift 21 % flattened)  centroid 1009 Hz (1009 as recorded, tilt +0 dB)  seam: match 0.45, step 0.12 x the loop's own 99.9th-percentile step, flux 0.80 x median
+  off  3726 rev/min (firing 124.2 Hz)  0.29 s, 9 cycles  from wikimedia/mx5_rideinjapan.mp3 56.06-56.52 s (drift 22 % flattened)  centroid 917 Hz (917 as recorded, tilt +0 dB)  seam: match 0.24, step 0.09 x the loop's own 99.9th-percentile step, flux 1.12 x median
+  off  3021 rev/min (firing 100.7 Hz)  0.16 s, 4 cycles  from wikimedia/mx5_rideinjapan.mp3 56.57-56.96 s (drift 21 % flattened)  centroid 0 Hz (0 as recorded, tilt +0 dB)  seam: match 0.71, step 0.18 x the loop's own 99.9th-percentile step, flux 1.26 x median
+
+engine 5 boxer "turbo flat four (WRX STI recording)": 2.0 firing pulses a turn, idle 850, redline 7000 rev/min
+  (on 0 from wikimedia/sti_tomei.mp3 109.90-110.36 skipped: under four engine cycles of material)
+  (off 1100 from wikimedia/sti_tomei.mp3 96.62-97.15 skipped: under four engine cycles of material)
+  on    850 rev/min (firing 28.3 Hz)  0.56 s, 4 cycles  from wikimedia/sti_tomei.mp3 138.81-139.53 s (drift 4 % flattened)  centroid 227 Hz (227 as recorded, tilt +0 dB)  seam: match 0.25, step 0.07 x the loop's own 99.9th-percentile step, flux 1.00 x median
+  on   1793 rev/min (firing 59.8 Hz)  0.87 s, 13 cycles  from wikimedia/sti_tomei.mp3 88.75-90.00 s (drift 3 % flattened)  centroid 194 Hz (169 as recorded, tilt +8 dB)  seam: match 0.50, step 0.10 x the loop's own 99.9th-percentile step, flux 1.66 x median
+  on   2878 rev/min (firing 95.9 Hz)  0.92 s, 22 cycles  from wikimedia/sti_tomei.mp3 127.78-128.85 s (drift 4 % flattened)  centroid 434 Hz (313 as recorded, tilt +8 dB)  seam: match 0.62, step 0.01 x the loop's own 99.9th-percentile step, flux 1.27 x median
+  on   3546 rev/min (firing 118.2 Hz)  0.41 s, 12 cycles  from wikimedia/sti_tomei.mp3 9.59-10.17 s (drift 6 % flattened)  centroid 783 Hz (1129 as recorded, tilt -8 dB)  seam: match 0.31, step 0.06 x the loop's own 99.9th-percentile step, flux 1.91 x median
+  on   4167 rev/min (firing 138.9 Hz)  0.29 s, 10 cycles  from wikimedia/sti_tomei.mp3 2.53-2.93 s (drift 4 % flattened)  centroid 860 Hz (860 as recorded, tilt +0 dB)  seam: match 0.19, step 0.02 x the loop's own 99.9th-percentile step, flux 1.85 x median
+  on   4940 rev/min (firing 164.7 Hz)  0.44 s, 18 cycles  from wikimedia/sti_tomei.mp3 209.35-209.91 s (drift 0 % flattened)  centroid 722 Hz (686 as recorded, tilt +8 dB)  seam: match 0.51, step 0.21 x the loop's own 99.9th-percentile step, flux 1.44 x median
+  off   850 rev/min (firing 28.3 Hz)  0.56 s, 4 cycles  from wikimedia/sti_tomei.mp3 138.81-139.53 s (drift 4 % flattened)  centroid 374 Hz (227 as recorded, tilt +8 dB)  seam: match 0.25, step 0.09 x the loop's own 99.9th-percentile step, flux 1.07 x median
+  off  1551 rev/min (firing 51.7 Hz)  0.31 s, 4 cycles  from wikimedia/sti_tomei.mp3 95.88-96.46 s (drift 26 % flattened)  centroid 756 Hz (756 as recorded, tilt +0 dB)  seam: match 0.59, step 0.05 x the loop's own 99.9th-percentile step, flux 1.10 x median
+loop squeal_a       4.04 s  from freesound/squeal4.mp3 4.00-8.50 s  gain +0.5 dB  centroid 1450 Hz  seam: match 0.18, step 0.27, flux 1.04
+loop squeal_b       0.89 s  from freesound/squeal3.mp3 6.10-7.15 s  gain +0.3 dB  centroid 1234 Hz  seam: match 0.30, step 0.05, flux 1.23
+loop spin           2.05 s  from freesound/burnout.mp3 3.20-5.60 s  gain -11.5 dB  centroid 1821 Hz  seam: match 0.24, step 0.10, flux 1.50
+loop skid_wet       0.82 s  from freesound/wet_stop.mp3 11.12-12.18 s  gain -3.9 dB  centroid 1877 Hz  seam: match 0.24, step 0.54, flux 1.14
+shot bov            0.54 s  from freesound/turbo_bov.mp3 2.06-2.60 s  gain +37.7 dB  centroid 1257 Hz
+shot pop1           0.42 s  from freesound/backfire_reverb.mp3 0.00-0.42 s  gain +6.5 dB  centroid 987 Hz
+shot pop2           0.44 s  from freesound/backfire_reverb.mp3 1.80-2.24 s  gain +9.3 dB  centroid 834 Hz
+shot pop3           0.38 s  from freesound/backfire_reverb.mp3 3.98-4.36 s  gain +7.1 dB  centroid 844 Hz
+shot pop4           0.48 s  from freesound/backfire_reverb.mp3 5.02-5.50 s  gain +2.6 dB  centroid 1003 Hz
+shot pop5           0.54 s  from freesound/backfire_reverb.mp3 5.80-6.34 s  gain +0.9 dB  centroid 1002 Hz
+shot pop6           0.24 s  from freesound/backfire_mono.mp3 0.18-0.42 s  gain +0.5 dB  centroid 997 Hz
+shot shift1         0.34 s  from freesound/shift_elise_in1.mp3 4.46-4.80 s  gain +7.8 dB  centroid 996 Hz
+shot shift2         0.26 s  from freesound/shift_elise_in1.mp3 8.22-8.48 s  gain +5.5 dB  centroid 607 Hz
+shot shift3         0.42 s  from freesound/shift_elise_in1.mp3 9.92-10.34 s  gain +6.2 dB  centroid 150 Hz
+shot crash_a        1.38 s  from freesound/crash1.mp3 0.02-1.40 s  gain +2.9 dB  centroid 1234 Hz
+shot crash_b        0.80 s  from freesound/crash2.mp3 0.00-0.80 s  gain +2.6 dB  centroid 1993 Hz
+shot crash_c        2.00 s  from freesound/crash_glass.mp3 0.00-2.00 s  gain -0.4 dB  centroid 2846 Hz
+shot clank          0.40 s  from freesound/clank.mp3 0.00-0.40 s  gain -1.4 dB  centroid 819 Hz
+shot glass          1.12 s  from freesound/glass.mp3 0.28-1.40 s  gain -0.5 dB  centroid 6415 Hz
+shot horn_a         0.54 s  from freesound/horn1.mp3 0.00-0.54 s  gain -0.5 dB  centroid 3087 Hz
+shot horn_b         0.81 s  from freesound/horn3.mp3 0.94-1.75 s  gain +16.0 dB  centroid 2235 Hz
+shot horn_c         0.22 s  from freesound/horn1.mp3 0.66-0.88 s  gain +0.1 dB  centroid 3173 Hz
+loop road           4.91 s  from freesound/interior_drive.mp3 1.00-6.60 s  gain +11.0 dB  centroid 222 Hz  seam: match 0.31, step 0.18, flux 1.26
+loop wind           6.17 s  from freesound/wind.mp3 4.00-11.00 s  gain -8.1 dB  centroid 518 Hz  seam: match 0.40, step 0.61, flux 1.27
+loop gravel         4.41 s  from freesound/gravel2.mp3 2.00-7.00 s  gain -2.0 dB  centroid 904 Hz  seam: match 0.22, step 0.21, flux 1.12
+
+engine 6 t_car "traffic saloon": 2.0 firing pulses a turn, idle 740, redline 6000 rev/min
+  on    742 rev/min (firing 24.7 Hz)  2.75 s, 17 cycles  from freesound/lancer_idle.mp3 0.20-6.40 s (drift 4 % flattened)  centroid 124 Hz (124 as recorded, tilt +0 dB)  seam: match 0.84, step 0.04 x the loop's own 99.9th-percentile step, flux 1.31 x median
+  on   2026 rev/min (firing 67.5 Hz)  2.31 s, 39 cycles  from wikimedia/eclipse.mp3 29.21-33.00 s (drift 4 % flattened)  centroid 176 Hz (197 as recorded, tilt -5 dB)  seam: match 0.45, step 0.14 x the loop's own 99.9th-percentile step, flux 1.01 x median
+  on   3502 rev/min (firing 116.7 Hz)  0.68 s, 20 cycles  from wikimedia/eclipse.mp3 22.55-23.43 s (drift 22 % flattened)  centroid 161 Hz (139 as recorded, tilt +8 dB)  seam: match 0.79, step 0.08 x the loop's own 99.9th-percentile step, flux 1.05 x median
+
+engine 7 t_kei "traffic kei (Suzuki Jimny recording)": 2.0 firing pulses a turn, idle 850, redline 6500 rev/min
+  (on 2200 from wikimedia/jimny.mp3 16.78-17.02 skipped: the stretch measures 2388 rev/min, not the 2200 it was taken for)
+  (on 1500 from wikimedia/jimny.mp3 17.20-17.62 skipped: under four engine cycles of material)
+  on    845 rev/min (firing 28.2 Hz)  1.99 s, 14 cycles  from wikimedia/jimny.mp3 20.55-22.75 s (drift 3 % flattened)  centroid 143 Hz (143 as recorded, tilt +0 dB)  seam: match 0.95, step 0.25 x the loop's own 99.9th-percentile step, flux 1.21 x median
+  on   3134 rev/min (firing 104.5 Hz)  0.23 s, 6 cycles  from wikimedia/jimny.mp3 16.27-16.69 s (drift 26 % flattened)  centroid 110 Hz (107 as recorded, tilt +8 dB)  seam: match 0.94, step 0.23 x the loop's own 99.9th-percentile step, flux 1.75 x median
+  on   4870 rev/min (firing 162.3 Hz)  1.46 s, 59 cycles  from wikimedia/jimny.mp3 54.24-55.82 s (drift 5 % flattened)  centroid 451 Hz (451 as recorded, tilt +0 dB)  seam: match 0.25, step 0.32 x the loop's own 99.9th-percentile step, flux 1.20 x median
+
+engine 8 t_bus "traffic bus diesel": 3.0 firing pulses a turn, idle 940, redline 2600 rev/min
+  on    946 rev/min (firing 47.3 Hz)  2.54 s, 20 cycles  from freesound/bus_idle.mp3 3.70-11.40 s (drift 2 % flattened)  centroid 284 Hz (284 as recorded, tilt +0 dB)  seam: match 0.89, step 0.04 x the loop's own 99.9th-percentile step, flux 1.55 x median
+
+engine 9 t_scooter "traffic scooter (Vespa two-stroke)": 1.0 firing pulses a turn, idle 1300, redline 6500 rev/min
+  (on 2200 from freesound/vespa1.mp3 5.02-5.23 skipped: the stretch measures 2000 rev/min, not the 2200 it was taken for)
+  (on 3000: not in freesound/vespa1.mp3 3.44-5.43)
+  on   1471 rev/min (firing 24.5 Hz)  0.57 s, 14 cycles  from freesound/vespa1.mp3 4.04-4.83 s (drift 26 % flattened)  centroid 290 Hz (290 as recorded, tilt +0 dB)  seam: match 0.53, step 0.82 x the loop's own 99.9th-percentile step, flux 1.49 x median
+  on   3921 rev/min (firing 65.3 Hz)  0.32 s, 21 cycles  from freesound/vespa1.mp3 6.97-7.38 s (drift 4 % flattened)  centroid 652 Hz (652 as recorded, tilt +0 dB)  seam: match 0.69, step 0.10 x the loop's own 99.9th-percentile step, flux 1.25 x median
+  on   4681 rev/min (firing 78.0 Hz)  0.65 s, 51 cycles  from freesound/vespa1.mp3 7.41-8.15 s (drift 31 % flattened)  centroid 700 Hz (700 as recorded, tilt +0 dB)  seam: match 0.18, step 0.07 x the loop's own 99.9th-percentile step, flux 1.35 x median
+
+engine 10 t_moto "traffic motorcycle": 2.0 firing pulses a turn, idle 1300, redline 9000 rev/min
+  on   3175 rev/min (firing 105.8 Hz)  0.57 s, 15 cycles  from freesound/motorbike_by.mp3 5.46-6.25 s (drift 4 % flattened)  centroid 1392 Hz (1135 as recorded, tilt +4 dB)  seam: match 0.64, step 0.10 x the loop's own 99.9th-percentile step, flux 1.24 x median
+  on   5783 rev/min (firing 192.8 Hz)  0.48 s, 23 cycles  from freesound/motorbike_by.mp3 6.76-7.36 s (drift 23 % flattened)  centroid 2028 Hz (2028 as recorded, tilt +0 dB)  seam: match 0.24, step 0.07 x the loop's own 99.9th-percentile step, flux 1.27 x median
+
+11 engines, 116 samples, 119.4 s of sound: 2.68 MB on disk (IMA ADPCM), 10.5 MB in memory (16-bit)

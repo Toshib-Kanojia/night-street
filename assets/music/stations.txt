@@ -1,0 +1,22 @@
+# Night Street radio. One "station" line, then its tracks in play order.
+#   station|NAME|STYLE
+#   track|file (in this folder)|Title|Author|gain (1 = as recorded; chosen so every track plays at about the same loudness)
+# Any format macOS can decode works (mp3, m4a, wav, aiff, flac). Every track here is CC0: see CREDITS.md.
+station|BAY FM 78.0|City funk
+track|midnight_cruiser.mp3|Midnight Cruiser|Zane Little Music|0.80
+track|drive.mp3|Drive|Zane Little Music|0.74
+track|freeway_fumes.mp3|Freeway Fumes|Zane Little Music|0.93
+station|NEON 84.7|Synth drive
+track|we_drove_all_night.m4a|We Drove All Night|Holizna|0.75
+track|nightdriv3r.mp3|NIGHTDRIV3R|R0B B3RY|0.29
+track|dj_synth_wave.mp3|DJ Synth Wave / Funk|Alex McCulloch|1.00
+station|MIDNIGHT 90.5|Late jazz and lo-fi
+track|blue_rain.mp3|Blue Rain|Alex McCulloch|0.61
+track|coffee_house_bump.m4a|Coffee House Bump|OatCog|1.03
+track|japanese_lofi_hiphop.mp3|Japanese Lofi HipHop Track|pickentcode|0.51
+track|slow_stride.m4a|Slow Stride|isaiah658|0.90
+track|a_day_in_night_out.m4a|A Day In, Night Out|Tsorthan Grove|1.25
+station|TOUGE 101.3|Eurobeat
+track|fever_stadium.mp3|Fever Stadium|MintoDog|0.62
+track|technomania101.m4a|Technomania101|Fupi|0.89
+track|fever_stadium_climax.mp3|Fever Stadium (Climax)|MintoDog|0.68
